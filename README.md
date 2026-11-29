@@ -2,7 +2,7 @@
 
 A lightweight Python service packaged in Docker that connects modern HP printers (e.g., HP OfficeJet Pro 8120e / 8122e series) to home servers and document management systems like **Paperless-ngx**.
 
-It listens for "Scan to Computer" events initiated directly from the printer's touchscreen panel using the **eSCL (AirScan / Mopria)** protocol over HTTPS, downloads scanned pages, and compiles them into PDFs saved directly to target directories.
+It listens for "Scan to Computer" events initiated directly from the printer's touchscreen panel using the **eSCL** protocol over HTTPS, downloads scanned pages, and compiles them into PDFs saved directly to target directories.
 
 > ⚠️ **DISCLAIMER & WARNING**
 > 
@@ -201,10 +201,10 @@ For the HP OfficeJet Pro 8120e / 8122e series, the ADF is simplex-only. Therefor
 
 ```yaml
 services:
-  hpscan:
+  hp-scan-to-computer:
     build: .
-    image: hpscan:latest
-    container_name: hpscan
+    image: hp-scan-to-computer:latest
+    container_name: hp-scan-to-computer
     restart: unless-stopped
     environment:
       - TZ=Europe/Berlin
@@ -220,7 +220,7 @@ services:
 docker compose up -d --build
 
 # View real-time logs
-docker logs -f hpscan
+docker logs -f hp-scan-to-computer
 ```
 
 ---
