@@ -1,0 +1,32 @@
+{
+  "config.example.json": {
+    "mtime": 1796200521.7764359,
+    "seen": 1796203568.5144424,
+    "ast_hash": "d8ca5cb867494f83372eb8ed5b74069f",
+    "semantic_hash": "d8ca5cb867494f83372eb8ed5b74069f"
+  },
+  "docker-compose.yaml": {
+    "mtime": 1793706907.642601,
+    "seen": 1796203568.51445,
+    "ast_hash": "ebfdebcabd51acfdc5aa1eddccd4df65",
+    "semantic_hash": "ebfdebcabd51acfdc5aa1eddccd4df65"
+  },
+  "main.py": {
+    "mtime": 1796200521.7764359,
+    "seen": 1796203568.5144525,
+    "ast_hash": "e44badbeaa96754126cd844d4d63ad7f",
+    "semantic_hash": "e44badbeaa96754126cd844d4d63ad7f"
+  },
+  "README.md": {
+    "mtime": 1796200521.7764359,
+    "seen": 1796203568.5144541,
+    "ast_hash": "5139af6e2c2ba032de6303e0a545fb02",
+    "semantic_hash": "5139af6e2c2ba032de6303e0a545fb02"
+  },
+  "requirements.txt": {
+    "mtime": 1796200521.7764359,
+    "seen": 1796203568.514455,
+    "ast_hash": "fece8087c7a86143555a076b9652ca31",
+    "semantic_hash": "fece8087c7a86143555a076b9652ca31"
+  }
+}
